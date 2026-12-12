@@ -6,7 +6,7 @@
 
 ### Engineering Principles
 - **Clean & Scalable Architecture:** Clear separation of concerns, layered/MVC patterns, and modular codebases built to grow.
-- **Security & Reliability First:** Strict input validation, explicit edge-case handling, and zero silent failures.
+- **Security & Reliability:** Strict input validation, explicit edge-case handling, and zero silent failures.
 - **Educational Open Source:** Well-documented starter templates, practical guides, and real-world patterns designed to help beginners adopt solid engineering standards from day one.
 
 ---
